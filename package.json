@@ -1,0 +1,41 @@
+{
+  "name": "web-xray",
+  "version": "1.0.0",
+  "description": "Explore the internal structure and performance hints of a web page: DOM size and depth, heading outline, images, scripts, forms and accessibility basics.",
+  "license": "MIT",
+  "author": "Evo Dev Solutions",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evo-dev-solutions/web-xray.git"
+  },
+  "homepage": "https://evo-dev-solutions.netlify.app/web-xray/",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "tsx --test tests/unit/*.test.ts",
+    "test:e2e": "tsx --test --test-concurrency=1 tests/e2e/*.test.ts",
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build && npm run test:e2e",
+    "screenshots": "node scripts/screenshots.mjs",
+    "social-card": "node scripts/social-card.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.1.0",
+    "linkedom": "^0.18.15",
+    "playwright": "^1.63.0",
+    "prettier": "3.8.1",
+    "tsx": "^4.23.12",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.50.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
