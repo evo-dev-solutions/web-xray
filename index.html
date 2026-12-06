@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web X-Ray — look inside a web page</title>
+    <meta
+      name="description"
+      content="Paste a web page's HTML and see its structure, heading outline and the hints that matter: DOM size, blocking scripts, missing alt text and unlabeled inputs. Runs in your browser. Open source."
+    />
+    <meta property="og:title" content="Web X-Ray" />
+    <meta property="og:description" content="Look inside a web page: structure, outline and hints." />
+    <meta property="og:image" content="social-card.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div>
+        <h1 data-i18n="title">Web X-Ray</h1>
+        <p class="tagline" data-i18n="tagline"></p>
+      </div>
+      <button id="lang" type="button" data-i18n="langSwitch" data-i18n-attr="aria-label:langLabel"></button>
+    </header>
+    <p class="notice" role="note" data-i18n="notice"></p>
+
+    <main id="main">
+      <section class="card" aria-labelledby="s-source">
+        <h2 id="s-source" data-i18n="source"></h2>
+        <label for="source" class="sr-only" data-i18n="source"></label>
+        <textarea id="source" rows="10" spellcheck="false"></textarea>
+        <div class="actions">
+          <label class="inline"
+            ><span data-i18n="example"></span>
+            <select id="example"></select>
+          </label>
+          <button id="load-example" type="button" data-i18n="loadExample"></button>
+          <button id="analyse" type="button" class="primary" data-i18n="analyse"></button>
+        </div>
+        <p id="error" class="error" role="alert"></p>
+      </section>
+
+      <div class="grid">
+        <section class="card" aria-labelledby="s-report">
+          <h2 id="s-report" data-i18n="report"></h2>
+          <dl id="report" class="report"></dl>
+        </section>
+
+        <section class="card" aria-labelledby="s-outline">
+          <h2 id="s-outline" data-i18n="outline"></h2>
+          <ol id="outline" class="outline"></ol>
+        </section>
+
+        <section class="card" aria-labelledby="s-hints">
+          <h2 id="s-hints" data-i18n="hints"></h2>
+          <ul id="hints" class="hints"></ul>
+        </section>
+      </div>
+    </main>
+
+    <dialog id="onboard" aria-labelledby="onboard-title">
+      <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+      <p data-i18n="onboardBody"></p>
+      <form method="dialog"><button type="submit" class="primary" data-i18n="onboardClose"></button></form>
+    </dialog>
+
+    <footer class="foot">
+      <p>MIT · <a href="https://github.com/evo-dev-solutions/web-xray">GitHub</a> · Evo Dev Solutions</p>
+    </footer>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
