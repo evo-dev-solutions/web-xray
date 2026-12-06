@@ -14,15 +14,15 @@ textarea ──► DOMParser (text/html) ──► analyze(doc, source) ──�
 
 ## Checks
 
-| Check                  | Rule                                                                                                                                                |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Elements and depth     | Every element under `documentElement`; depth counts ancestors up to the root.                                                                       |
-| Blocking scripts       | A `script` inside `head` without `defer`, `async` or `type="module"`.                                                                               |
-| Images without alt     | No `alt` attribute at all. `alt=""` is accepted as decorative.                                                                                      |
+| Check                  | Rule                                                                                                                                         |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Elements and depth     | Every element under `documentElement`; depth counts ancestors up to the root.                                                                |
+| Blocking scripts       | A `script` inside `head` without `defer`, `async` or `type="module"`.                                                                        |
+| Images without alt     | No `alt` attribute at all. `alt=""` is accepted as decorative.                                                                               |
 | Inputs without a label | Not inside a `label`, no `for` pointing at a label, and no `aria-label`, `aria-labelledby` or `title`. Hidden and submit inputs are skipped. |
-| Links without text     | No text, no `aria-label`, and no `img` inside.                                                                                                      |
-| Skipped headings       | A heading more than one level deeper than the previous heading.                                                                                     |
-| Single h1              | Exactly one `h1` expected.                                                                                                                          |
+| Links without text     | No text, no `aria-label`, and no `img` inside.                                                                                               |
+| Skipped headings       | A heading more than one level deeper than the previous heading.                                                                              |
+| Single h1              | Exactly one `h1` expected.                                                                                                                   |
 
 Thresholds for "large" (more than 1,500 elements) and "deep" (more than 15 levels) are constants in `src/analyze.ts`.
 
