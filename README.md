@@ -9,7 +9,7 @@
 
 > Everything runs in your browser. Nothing is fetched from the network: only the HTML you paste is analysed. It is a teaching tool, not a full audit.
 
-Live demo: <https://evo-dev-solutions.netlify.app/web-xray/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/web-xray/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![Web X-Ray in English](docs/screenshots/desktop.png)
 
